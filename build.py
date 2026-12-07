@@ -42,6 +42,19 @@ SITES = [
         "featured": True,
     },
     {
+        "id": "csbooks",
+        "name": "CS-Books 精选资料清单",
+        "sub": "cs-books",
+        "url": f"{PAGES}/cs-books.html",
+        "repo": f"{GH}/aheelv.github.io/blob/main/cs-books.html",
+        "desc": "115 本 AI / 机器学习 / 深度学习 / 数学 / 设计模式 / 程序员软技能书目，附百度网盘直链与提取码，逐条 HTTP 核验可用；另附飞桨深度学习百科的可直接下载入口。",
+        "tags": ["资料", "AI", "书单", "115 本"],
+        "icon": "book",
+        "accent": "teal",
+        "status": "ok",
+        "featured": False,
+    },
+    {
         "id": "wps",
         "name": "计算机二级 WPS 培训站",
         "sub": "wps_2_test_learn",
@@ -221,7 +234,7 @@ def build():
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#4f46e5">
 <title>aheelv · 数字资源总入口</title>
-<meta name="description" content="GitHub 账号 aheelv 的公开站点与项目统一入口：6 个在线 GitHub Pages 站点、78 个可访问页面、7 个公开仓库，含状态核查与失效标记。">
+<meta name="description" content="GitHub 账号 aheelv 的公开站点与项目统一入口：7 个在线入口、78 个可访问页面、7 个公开仓库，含状态核查与失效标记。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>a</text></svg>">
 <link rel="stylesheet" href="assets/portal/style.css">
 </head>
@@ -261,7 +274,7 @@ def build():
     <h1>一个入口，<span>抵达全部</span></h1>
     <p class="hero-lead">汇总账号 <strong>aheelv</strong> 名下所有可访问的 GitHub Pages 站点与公开仓库。每个条目都标注名称、说明、分类与可访问状态，链接逐条核验。</p>
     <div class="hero-stats">
-      <div class="stat"><b>6</b><span>在线站点</span></div>
+      <div class="stat"><b>7</b><span>在线站点</span></div>
       <div class="stat"><b>''' + str(total_pages) + '''</b><span>可访问页面</span></div>
       <div class="stat"><b>7</b><span>公开仓库</span></div>
       <div class="stat"><b>''' + str(len(ISSUES)) + '''</b><span>状态标记</span></div>
@@ -297,9 +310,9 @@ def build():
     <div>
       <span class="section-no">01 / SITES</span>
       <h2>在线 GitHub Pages 站点</h2>
-      <p>6 个站点均已通过 HTTP 200 核验。点击标题打开站点，「源码」直达对应仓库。</p>
+      <p>7 个入口均已通过 HTTP 200 核验。点击标题打开站点，「源码」直达对应仓库或页面。</p>
     </div>
-    <span class="section-count">6 个站点</span>
+    <span class="section-count">7 个入口</span>
   </div>
   <div class="site-grid">
 ''')
