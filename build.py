@@ -54,71 +54,6 @@ SITES = [
         "status": "ok",
         "featured": False,
     },
-    {
-        "id": "wps",
-        "name": "计算机二级 WPS 培训站",
-        "sub": "wps_2_test_learn",
-        "url": f"{PAGES}/wps_2_test_learn/",
-        "repo": f"{GH}/wps_2_test_learn",
-        "desc": "大连财经学院校内教学资料：11 次课 44 课时、72 道实操题、781 道理论题、122 节点知识图谱与模拟考试系统。",
-        "tags": ["教学", "考试", "WPS", "题库"],
-        "icon": "book",
-        "accent": "teal",
-        "status": "ok",
-        "featured": True,
-    },
-    {
-        "id": "course",
-        "name": "AI 工具应用实践课程",
-        "sub": "maxhub",
-        "url": f"{PAGES}/maxhub/",
-        "repo": f"{GH}/maxhub",
-        "desc": "32 课时 16 次课完整课程门户：课件、教学大纲、逐课练习资源、AI 应用实践案例与教材，零外部依赖。",
-        "tags": ["课程", "AI", "实践", "16 课"],
-        "icon": "terminal",
-        "accent": "amber",
-        "status": "ok",
-        "featured": True,
-    },
-    {
-        "id": "game",
-        "name": "星集游戏舱",
-        "sub": "game",
-        "url": f"{PAGES}/game/",
-        "repo": f"{GH}/game",
-        "desc": "20 款零依赖单页小游戏，支持开始/暂停/重开/计分与难度选择，附参数化提示词生成器，便于二次创作。",
-        "tags": ["游戏", "前端", "零依赖", "20 款"],
-        "icon": "game",
-        "accent": "rose",
-        "status": "ok",
-        "featured": True,
-    },
-    {
-        "id": "genealogy",
-        "name": "孙氏族谱",
-        "sub": "sun-clan-genealogy",
-        "url": f"{PAGES}/sun-clan-genealogy/",
-        "repo": f"{GH}/sun-clan-genealogy",
-        "desc": "1,752 人族谱静态站：SVG 世系树与血缘图、三层校验体系、角色权限治理，原生 ES Modules，零构建。",
-        "tags": ["族谱", "可视化", "数据", "零构建"],
-        "icon": "tree",
-        "accent": "violet",
-        "status": "ok",
-        "featured": False,
-    },
-    {
-        "id": "micro",
-        "name": "AI 技术应用微专业",
-        "sub": "ai",
-        "url": f"{PAGES}/ai/",
-        "repo": f"{GH}/ai",
-        "desc": "微专业建设成果发布：课程管理站、6 门课程教学大纲汇编、6 份建设专题报告（179 页截图）三个子站。",
-        "tags": ["教学", "AI", "微专业", "成果"],
-        "icon": "layers",
-        "accent": "sky",
-        "status": "ok",
-        "featured": False,
-    },
 ]
 
 # ---------------------------------------------------------------------------
@@ -234,7 +169,7 @@ def build():
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#4f46e5">
 <title>aheelv · 数字资源总入口</title>
-<meta name="description" content="GitHub 账号 aheelv 的公开站点与项目统一入口：7 个在线入口、78 个可访问页面、7 个公开仓库，含状态核查与失效标记。">
+<meta name="description" content="GitHub 账号 aheelv 的公开站点与项目统一入口：2 个在线入口、78 个可访问页面、7 个公开仓库，含状态核查与失效标记。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>a</text></svg>">
 <link rel="stylesheet" href="assets/portal/style.css">
 </head>
@@ -274,7 +209,7 @@ def build():
     <h1>一个入口，<span>抵达全部</span></h1>
     <p class="hero-lead">汇总账号 <strong>aheelv</strong> 名下所有可访问的 GitHub Pages 站点与公开仓库。每个条目都标注名称、说明、分类与可访问状态，链接逐条核验。</p>
     <div class="hero-stats">
-      <div class="stat"><b>7</b><span>在线站点</span></div>
+      <div class="stat"><b>2</b><span>在线站点</span></div>
       <div class="stat"><b>''' + str(total_pages) + '''</b><span>可访问页面</span></div>
       <div class="stat"><b>7</b><span>公开仓库</span></div>
       <div class="stat"><b>''' + str(len(ISSUES)) + '''</b><span>状态标记</span></div>
@@ -310,9 +245,9 @@ def build():
     <div>
       <span class="section-no">01 / SITES</span>
       <h2>在线 GitHub Pages 站点</h2>
-      <p>7 个入口均已通过 HTTP 200 核验。点击标题打开站点，「源码」直达对应仓库或页面。</p>
+      <p>2 个入口均已通过 HTTP 200 核验。其余站点已并入数字资源中心「站点与归档」，在此不再重复挂载。</p>
     </div>
-    <span class="section-count">7 个入口</span>
+    <span class="section-count">2 个入口</span>
   </div>
   <div class="site-grid">
 ''')
