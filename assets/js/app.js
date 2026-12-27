@@ -320,3 +320,6 @@
     }
   };
 })();
+
+/* 统一返回按钮加载器（back-home） */
+(function(){try{if(window.__ahBackHomeLoader)return;window.__ahBackHomeLoader=1;if(document.querySelector('script[data-ah-back-home]'))return;var cs=document.currentScript||document.querySelector('script[src*="assets/js/app.js"]');if(!cs||!cs.src)return;var s=document.createElement('script');s.src=cs.src.replace(/app\.js(?:\?.*)?$/,'back-home.js');s.setAttribute('data-ah-back-home','1');s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
